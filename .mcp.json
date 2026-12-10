@@ -2,20 +2,7 @@
   "mcpServers": {
     "diply": {
       "type": "http",
-      "url": "https://diply.uz/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://diply.uz/authorize",
-            "tokenUrl": "https://diply.uz/token",
-            "registrationUrl": "https://diply.uz/register",
-            "client": {
-              "mode": "dcr"
-            }
-          }
-        }
-      }
+      "url": "https://diply.uz/mcp"
     }
   }
 }
