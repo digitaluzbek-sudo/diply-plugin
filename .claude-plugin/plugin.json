@@ -3,12 +3,25 @@
   "displayName": "diply",
   "version": "0.1.0",
   "description": "Ad reporting, campaign management and SEO for Google Ads, Meta Ads, Yandex Direct, Telegram Ads, Yandex Metrica, GA4 and Search Console. Every change to live advertising is proposed first and applied only after the user confirms it.",
-  "author": { "name": "diply", "url": "https://diply.uz" },
+  "author": {
+    "name": "diply",
+    "url": "https://diply.uz"
+  },
   "homepage": "https://diply.uz",
   "repository": "https://github.com/digitaluzbek-sudo/diply-plugin",
   "license": "MIT",
-  "keywords": ["marketing", "advertising", "google-ads", "meta-ads", "yandex-direct", "telegram-ads", "analytics", "seo", "reporting"],
-  "icon": "./icon.png",
+  "keywords": [
+    "marketing",
+    "advertising",
+    "google-ads",
+    "meta-ads",
+    "yandex-direct",
+    "telegram-ads",
+    "analytics",
+    "seo",
+    "reporting"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://diply.uz/docs",
   "supportUrl": "https://diply.uz/contacts",
   "privacyPolicyUrl": "https://diply.uz/privacy",
