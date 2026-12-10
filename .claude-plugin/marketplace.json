@@ -1,0 +1,12 @@
+{
+  "name": "diply",
+  "description": "The diply plugin: ad reporting, campaign management and SEO in a conversation with Claude.",
+  "owner": { "name": "diply", "url": "https://diply.uz" },
+  "plugins": [
+    {
+      "name": "diply",
+      "source": "./",
+      "description": "Ad reporting, campaign management and SEO for Google Ads, Meta Ads, Yandex Direct, Telegram Ads, Yandex Metrica, GA4 and Search Console."
+    }
+  ]
+}
